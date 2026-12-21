@@ -48,7 +48,9 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--gold); outline
 .topbar { background: var(--paper); border-bottom: 1px solid var(--rule); }
 .topbar-inner { max-width: 920px; margin: 0 auto; padding: 10px clamp(18px, 4vw, 40px); display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .brand { font-weight: 700; color: var(--navy); text-decoration: none; letter-spacing: .01em; display: flex; align-items: center; gap: 10px; }
-.brand-mark { width: 30px; height: 18px; flex: none; }
+.brand-logo { height: 30px; width: auto; flex: none; }
+.brand-title { padding-left: 12px; border-left: 2px solid var(--gold); line-height: 1.2; }
+@media (max-width: 420px) { .brand-logo { height: 24px; } .brand-title { padding-left: 9px; } }
 .contents { position: relative; }
 .contents > summary { list-style: none; cursor: pointer; font-weight: 600; color: var(--blue); padding: 6px 12px; border: 1px solid var(--rule); border-radius: 999px; font-size: .92rem; }
 .contents > summary::-webkit-details-marker { display: none; }

@@ -47,7 +47,7 @@ Each phase page has the same three parts, carried over from the 2025 Path to Suc
 
 The theme is the road and the sunrise from the original guide's cover and OCTC's logo, with a rainbow of six phase colors. OCTC navy (`#011d41`), blue (`#00467f`), and gold (`#e7a614`) frame the pages. Bright phase colors are for bars and accents only; text uses the deep version of each color, which meets WCAG AA contrast. A phase is always labeled with its name and number, so color is never the only signal.
 
-The OCTC logo (`images/owensboro-logo-horizontal.png`) is the approved horizontal RGB version from [stephs-stuff/steph-ai-style](https://github.com/stephs-stuff/steph-ai-style/blob/main/OCTC-Brand-Assets.md). Don't recolor or redraw it; follow the [KCTCS brand guide](https://kctcs.edu/newsroom/marketing/brand-guide/).
+The OCTC logos (`images/owensboro-logo-horizontal.png` on the cover, `images/octc-logo-horizontal.png` in the top bar) are approved horizontal RGB versions from [stephs-stuff/steph-ai-style](https://github.com/stephs-stuff/steph-ai-style/blob/main/OCTC-Brand-Assets.md). Don't recolor, crop, or redraw them, and don't use the state-and-sun icon by itself; follow the [KCTCS brand guide](https://kctcs.edu/newsroom/marketing/brand-guide/).
 
 ## Sources
 
