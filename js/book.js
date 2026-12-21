@@ -47,8 +47,15 @@
       homeLi.appendChild(home); ul.appendChild(homeLi);
       CHAPTERS.forEach(function (c, i) {
         var li = el("li"), a = el("a", { href: ROOT + c.file });
-        a.appendChild(el("span", { "class": "num" }, pad(i + 1)));
+        a.appendChild(el("span", { "class": "num" }, ""));
         a.appendChild(el("span", {}, c.title));
+        if (c.phase) {
+          a.className = "is-phase";
+          a.style.setProperty("--c", "var(--p" + c.phase + ")");
+          a.style.setProperty("--cd", "var(--p" + c.phase + "-deep)");
+          a.style.setProperty("--ct", "var(--p" + c.phase + "-tint)");
+          a.querySelector(".num").textContent = String(c.phase);
+        }
         if (c.file === here && !inSection) a.setAttribute("aria-current", "page");
         li.appendChild(a); ul.appendChild(li);
       });

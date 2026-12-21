@@ -58,6 +58,10 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--gold); outline
 .contents-list a:hover { background: var(--ground); }
 .contents-list a[aria-current="page"] { background: var(--gold-soft); font-weight: 700; color: var(--navy); }
 .contents-list .num { font-size: .75rem; font-weight: 700; color: var(--muted); font-variant-numeric: tabular-nums; }
+.contents-list a.is-phase { font-weight: 700; color: var(--cd); align-items: center; }
+.contents-list a.is-phase .num { width: 1.45rem; height: 1.45rem; border-radius: 6px; background: var(--c); color: var(--navy); display: flex; align-items: center; justify-content: center; font-size: .8rem; font-weight: 800; }
+.contents-list a.is-phase:hover { background: var(--ct); }
+.contents-list a.is-phase[aria-current="page"] { background: var(--ct); color: var(--cd); }
 
 /* ---------- page ---------- */
 main { max-width: 920px; margin: 0 auto; background: var(--paper); padding: 0 clamp(18px, 4vw, 40px) 40px; min-height: 70vh; }
