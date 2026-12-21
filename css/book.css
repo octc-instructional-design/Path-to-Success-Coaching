@@ -58,6 +58,8 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--gold); outline
 .contents-list a:hover { background: var(--ground); }
 .contents-list a[aria-current="page"] { background: var(--gold-soft); font-weight: 700; color: var(--navy); }
 .contents-list .num { font-size: .75rem; font-weight: 700; color: var(--muted); font-variant-numeric: tabular-nums; }
+.contents-list a { align-items: center; }
+.contents-list .num.ico { width: 1.45rem; height: 1.45rem; border-radius: 6px; border: 1.5px solid #c9cfda; color: var(--navy); display: flex; align-items: center; justify-content: center; }
 .contents-list a.is-phase { font-weight: 700; color: var(--cd); align-items: center; }
 .contents-list a.is-phase .num { width: 1.45rem; height: 1.45rem; border-radius: 6px; background: var(--c); color: var(--navy); display: flex; align-items: center; justify-content: center; font-size: .8rem; font-weight: 800; }
 .contents-list a.is-phase:hover { background: var(--ct); }

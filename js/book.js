@@ -19,6 +19,18 @@
     { file: "my-path-plan.html", title: "My Path to Success Plan" }
   ];
   var REPO = "octc-instructional-design/Path-to-Success-Coaching";
+  var I = function (d) { return '<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="' + d + '" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>'; };
+  var ICONS = {
+    "index.html": I("M4 11l8-7 8 7M6 9.5V20h12V9.5"),
+    "about.html": I("M4 17h16M7 17a5 5 0 0 1 10 0M12 7V4M6.3 10.3L4.5 8.5M17.7 10.3l1.8-1.8"),
+    "getting-ready.html": I("M5 12.5l4.2 4.2L19 7"),
+    "resources.html": I("M12 3v18M6 6h11l3 3-3 3H6z"),
+    "prep-sheet.html": I("M7 9V4h10v5M7 17H5V10h14v7h-2M7 14h10v6H7z"),
+    "my-path-plan.html": I("M7 9V4h10v5M7 17H5V10h14v7h-2M7 14h10v6H7z"),
+    "coaches/index.html": I("M6 11h12v9H6zM8.5 11V8a3.5 3.5 0 0 1 7 0v3")
+  };
+  function icon(span, key) { if (ICONS[key]) { span.innerHTML = ICONS[key]; span.className = "num ico"; } }
+
 
   var here = location.pathname.split("/").pop() || "index.html";
   var ROOT = "";
@@ -41,13 +53,13 @@
       var ul = el("ul", { "class": "contents-list" });
       var homeLi = el("li");
       var home = el("a", { href: ROOT + "index.html" });
-      home.appendChild(el("span", { "class": "num" }, ""));
+      var hn = el("span", { "class": "num" }, ""); icon(hn, "index.html"); home.appendChild(hn);
       home.appendChild(el("span", {}, "Cover and contents"));
       if (here === "index.html" && !inSection) home.setAttribute("aria-current", "page");
       homeLi.appendChild(home); ul.appendChild(homeLi);
       CHAPTERS.forEach(function (c, i) {
         var li = el("li"), a = el("a", { href: ROOT + c.file });
-        a.appendChild(el("span", { "class": "num" }, ""));
+        var nm = el("span", { "class": "num" }, ""); if (!c.phase) icon(nm, c.file); a.appendChild(nm);
         a.appendChild(el("span", {}, c.title));
         if (c.phase) {
           a.className = "is-phase";
@@ -60,7 +72,7 @@
         li.appendChild(a); ul.appendChild(li);
       });
       var sLi = el("li"), sA = el("a", { href: ROOT + "coaches/index.html" });
-      sA.appendChild(el("span", { "class": "num" }, ""));
+      var sn = el("span", { "class": "num" }, ""); icon(sn, "coaches/index.html"); sA.appendChild(sn);
       sA.appendChild(el("span", {}, "For Success Coaches"));
       if (inSection) sA.setAttribute("aria-current", "page");
       sLi.appendChild(sA); ul.appendChild(sLi);
