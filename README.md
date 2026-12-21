@@ -21,7 +21,7 @@ dont-settle.html        Phase 6
 resources.html          Resources and Referrals
 prep-sheet.html         Printable tool: Appointment Prep Sheet (for coaches)
 my-path-plan.html       Printable tool: My Path to Success Plan (filled in with a student, given to them)
-coaches/                For Success Coaches section (access code): index.html lists each term; one page per term (fall-2026.html, ...); student-voice.html forwards to index.html
+coaches/                For Success Coaches section (access code): index.html lists each term; one page per term for student results (fall-2025.html, fall-2026.html, ...) and for the advisor self-assessment (coaches-fall-2025.html, ...); student-voice.html forwards to index.html
 js/gate.js              Access-code gate for the coaches section
 js/tools.js             Print button, two-step clear, plain-text paste, picked resources
 fonts/                  Patrick Hand (SIL Open Font License) for typed answers on the printable tools
