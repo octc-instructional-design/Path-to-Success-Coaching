@@ -132,22 +132,15 @@ table.data td:last-child, table.data th:last-child { text-align: right; width: 7
 .road-cover { margin: 0 0 2rem; }
 .road-cover h2 { margin-top: .5rem; }
 .rc-lede { color: var(--muted); }
-.rc-wrap { position: relative; aspect-ratio: 840 / 880; max-width: 840px; margin: 0 auto; }
-.rc-road { position: absolute; inset: 0; width: 100%; height: 100%; }
-.rc-list { list-style: none; margin: 0; padding: 0; }
-.rc-stop { position: absolute; transform: translateY(-50%); width: 50%; margin: 0; padding: 12px 16px; background: var(--ct); border: 2px solid var(--c); border-radius: 14px; line-height: 1.35; }
-.rc-right { left: 47%; }
-.rc-left { left: 3%; }
+.rc-wrap { position: relative; max-width: 760px; }
+.rc-list { list-style: none; margin: 0; padding: 14px 0; position: relative; display: grid; gap: 16px; }
+.rc-list::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 60px; border-radius: 6px;
+  background: url("../images/brick-road-vertical.svg") left top / 60px 120px repeat-y; border-inline: 2px solid var(--gold); }
+.rc-stop { position: relative; margin: 0 0 0 38px; padding: 14px 18px; background: var(--ct); border: 2px solid var(--c); border-radius: 14px; line-height: 1.35; box-shadow: 0 2px 0 #011d4110; }
 .rc-phase { display: block; font-size: .74rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--cd); }
 .rc-num { font-size: 1.9rem; font-weight: 800; color: var(--cd); line-height: 1.1; }
-.rc-text { font-size: 1rem; color: var(--ink); }
-@media (max-width: 700px) {
-  .rc-wrap { aspect-ratio: auto; }
-  .rc-road { display: none; }
-  .rc-list { position: relative; padding-left: 26px; display: grid; gap: 12px; }
-  .rc-list::before { content: ""; position: absolute; left: 6px; top: 0; bottom: 0; width: 12px; border-radius: 6px; background: repeating-linear-gradient(#f2c12e 0 18px, #fff3cf 18px 20px); }
-  .rc-stop { position: static; transform: none; width: auto; }
-}
+.rc-text { font-size: 1.02rem; color: var(--ink); }
+@media (max-width: 560px) { .rc-list::before { width: 40px; background-size: 40px 80px; } .rc-stop { margin-left: 24px; } }
 
 /* ---------- footer, pager ---------- */
 .pager { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 2.5rem 0 0; padding-top: 1.25rem; border-top: 1px solid var(--rule); }
