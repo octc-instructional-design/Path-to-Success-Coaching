@@ -24,7 +24,7 @@ js/book.js              Chapter order, contents menu, phase road, previous/next 
 images/                 Sunrise artwork, brick tile for the footer, OCTC logo
 ```
 
-Each phase page has the same three parts, carried over from the 2025 Path to Success Advising Guide: **Goal**, **How it looks**, and **Questions to try**.
+Each phase page has the same three parts, carried over from the 2025 Path to Success Advising Guide: **Goal** (in the colored header, under the phase name), **How it looks**, and **Questions to try**.
 
 ## Adding or changing a page
 
