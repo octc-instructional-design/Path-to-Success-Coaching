@@ -111,13 +111,16 @@ li { margin: 0 0 .45rem; }
 .badge-phase { background: var(--c); color: var(--navy); }
 .badge-intro { border: 2px solid var(--gold); color: var(--navy); background: var(--gold-soft); }
 .toc a[href='resources.html'] .badge-intro { border-color: var(--blue); background: #e8f1fa; color: var(--blue); }
-.toc a[href='student-voice.html'] .badge-intro { border-color: var(--blue); background: #e8f1fa; color: var(--blue); }
+.badge-data, .toc a[href='student-voice.html'] .badge-intro { border-color: var(--blue); background: #e8f1fa; color: var(--blue); }
 .badge-tool { border-color: var(--navy); background: #fff; color: var(--navy); }
 .toc strong { display: block; color: var(--navy); font-size: 1.05rem; }
 .toc small { display: block; color: var(--muted); font-size: .9rem; line-height: 1.4; }
 .toc .arrow { color: var(--muted); }
 
 /* ---------- data pages ---------- */
+.crumb { margin: 0 0 10px; font-size: .9rem; }
+.crumb a { text-decoration: none; }
+.crumb a:hover { text-decoration: underline; }
 .stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 1.25rem 0 .5rem; }
 .stat { background: var(--ground); border-radius: 12px; padding: 14px 16px; }
 .stat-num { display: block; font-size: 1.8rem; font-weight: 800; color: var(--navy); line-height: 1.1; }

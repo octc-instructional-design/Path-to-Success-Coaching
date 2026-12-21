@@ -21,7 +21,7 @@ dont-settle.html        Phase 6
 resources.html          Resources and Referrals
 prep-sheet.html         Printable tool: Appointment Prep Sheet (for coaches)
 my-path-plan.html       Printable tool: My Path to Success Plan (filled in with a student, given to them)
-coaches/                For Success Coaches section (access code): index.html, student-voice.html
+coaches/                For Success Coaches section (access code): index.html, student-voice.html (list of terms), one page per term (fall-2026.html, ...)
 js/gate.js              Access-code gate for the coaches section
 js/tools.js             Print button, two-step clear, plain-text paste, picked resources
 fonts/                  Patrick Hand (SIL Open Font License) for typed answers on the printable tools
@@ -55,7 +55,7 @@ Each phase page has the same three parts, carried over from the 2025 Path to Suc
 
 **The gate is a courtesy, not security.** GitHub Pages serves every file publicly, and the page text is visible in this repository. Use it to keep material out of casual view; never put student names, individual results, or anything confidential here. To change the code, replace `CODE` in `js/gate.js` with `btoa('newcode')` (run that in any browser console). Codes are not case-sensitive.
 
-**Updating the student results each term:** replace the numbers and the term name in `coaches/student-voice.html` after the AAI term report is approved (Week 8, fall and spring). Name topics in plain words, not the inventory's item wording, and keep the FAU credit.
+**Adding a new term's student results:** after the AAI term report is approved (Week 8, fall and spring), copy the latest term page (for example `fall-2026.html` to `spring-2027.html`), change the term name and the numbers, and add the new term at the top of the list in `student-voice.html`, moving "Current term" to it. Keep earlier term pages as they are. Name topics in plain words, not the inventory's item wording, and keep the FAU credit.
 
 ## Printable tools (experimental)
 
