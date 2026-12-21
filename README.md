@@ -49,7 +49,7 @@ Each phase page has the same three parts, carried over from the 2025 Path to Suc
 
 ## Printable tools (experimental)
 
-The prep sheet and the student plan are web forms that print to one letter-size page. **They store nothing**: no submit button, no saving in the browser, and closing the page clears them. Typed answers print in Patrick Hand so they read as filled in; empty fields print as ruled lines, so either form also works printed blank. On the student plan, only the resources the coach checks will print.
+The prep sheet and the student plan are web forms built for printing on letter-size paper. The student plan prints the plan on the front and the checked resources on the back. **They store nothing**: no submit button, no saving in the browser, and closing the page clears them. Fields are outlined boxes; typed answers print in Patrick Hand so they read as filled in, and empty boxes leave room to write by hand. On the student plan, only the resources the coach checks will print.
 
 A printed or saved copy with a student's name on it is a record about that student. Coaches save it to their OneDrive advising folder, not email or shared drives; the note of record stays in PeopleSoft.
 
