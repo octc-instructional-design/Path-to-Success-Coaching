@@ -15,6 +15,7 @@
     { file: "deliver.html", title: "Deliver", phase: 5 },
     { file: "dont-settle.html", title: "Don't Settle", phase: 6 },
     { file: "resources.html", title: "Resources and Referrals" },
+    { file: "student-voice.html", title: "What Our Students Tell Us" },
     { file: "prep-sheet.html", title: "Appointment Prep Sheet" },
     { file: "my-path-plan.html", title: "My Path to Success Plan" }
   ];
