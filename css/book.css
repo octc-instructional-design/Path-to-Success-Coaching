@@ -13,7 +13,7 @@
   --paper: #ffffff;
 
   /* Phase colors. Bright = bricks and accents only. Deep = text. Tint = backgrounds. */
-  --p1: #e04a3f; --p1-deep: #a8231b; --p1-tint: #fdecea;
+  --p1: #e5577e; --p1-deep: #a3264f; --p1-tint: #fdedf2;
   --p2: #f28c28; --p2-deep: #a84400; --p2-tint: #fef1e5;
   --p3: #f2c12e; --p3-deep: #7a5600; --p3-tint: #fdf6df;
   --p4: #4caf50; --p4-deep: #2a7030; --p4-tint: #eaf5ea;
@@ -119,6 +119,7 @@ li { margin: 0 0 .45rem; }
 .pager small { display: block; color: var(--muted); font-size: .8rem; }
 .pager .next { text-align: right; grid-column: 2; }
 .source { margin-top: 2rem; font-size: .86rem; color: var(--muted); }
+.page-foot::before { content: ""; flex: 1 0 100%; height: clamp(34px, 6vw, 62px); margin: 0 0 6px; background: url("../images/brick-road.svg") center / contain no-repeat; }
 .page-foot { margin-top: 1.5rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; font-size: .82rem; color: var(--muted); }
 .page-foot a { color: inherit; }
 .refs li { font-size: .95rem; }
