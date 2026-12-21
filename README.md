@@ -19,6 +19,10 @@ design.html             Phase 4
 deliver.html            Phase 5
 dont-settle.html        Phase 6
 resources.html          Resources and Referrals
+prep-sheet.html         Printable tool: Appointment Prep Sheet (for coaches)
+my-path-plan.html       Printable tool: My Path to Success Plan (filled in with a student, given to them)
+js/tools.js             Print button, two-step clear, plain-text paste, picked resources
+fonts/                  Patrick Hand (SIL Open Font License) for typed answers on the printable tools
 css/book.css            One stylesheet for every page, including the six phase colors
 js/book.js              Chapter order, contents menu, phase road, previous/next links, last-updated date
 images/                 Sunrise artwork, brick tile for the footer, OCTC logo
@@ -42,6 +46,12 @@ Each phase page has the same three parts, carried over from the 2025 Path to Suc
 6. **Resource names and links live on `resources.html`.** Phase pages link there so a renamed office means one edit.
 7. **Credit what we use.** The six phases and their names come from the Appreciative Advising model (Bloom, Hutson, & He). Explain ideas in our own words and cite the source. Workbook activities and FAU instruments (the advisor self-assessment and the Appreciative Advising Inventory) are not reproduced here without permission.
 8. **After changing `css/book.css` or `js/book.js`**, raise the `?v=` number on every page so browsers load the new version.
+
+## Printable tools (experimental)
+
+The prep sheet and the student plan are web forms that print to one letter-size page. **They store nothing**: no submit button, no saving in the browser, and closing the page clears them. Typed answers print in Patrick Hand so they read as filled in; empty fields print as ruled lines, so either form also works printed blank. On the student plan, only the resources the coach checks will print.
+
+A printed or saved copy with a student's name on it is a record about that student. Coaches save it to their OneDrive advising folder, not email or shared drives; the note of record stays in PeopleSoft.
 
 ## Design
 
