@@ -123,7 +123,7 @@ li { margin: 0 0 .45rem; }
 .pager small { display: block; color: var(--muted); font-size: .8rem; }
 .pager .next { text-align: right; grid-column: 2; }
 .source { margin-top: 2rem; font-size: .86rem; color: var(--muted); }
-.page-foot::before { content: ""; flex: 1 0 100%; height: 36px; margin: 0 0 10px; background: url("../images/brick.svg") left top / 384px 36px repeat-x; border-block: 2px solid var(--gold); border-radius: 2px; }
+.page-foot::before { content: ""; flex: 1 0 100%; height: 8px; margin: 0 0 14px; border-radius: 4px; background: linear-gradient(90deg, var(--p1) 0 16.2%, transparent 16.2% 16.8%, var(--p2) 16.8% 32.9%, transparent 32.9% 33.5%, var(--p3) 33.5% 49.7%, transparent 49.7% 50.3%, var(--p4) 50.3% 66.5%, transparent 66.5% 67.1%, var(--p5) 67.1% 83.2%, transparent 83.2% 83.8%, var(--p6) 83.8% 100%); }
 .page-foot { margin-top: 1.5rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 24px; font-size: .82rem; color: var(--muted); }
 .foot-logo { height: 40px; width: auto; }
 .foot-text { text-align: right; }

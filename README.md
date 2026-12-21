@@ -25,7 +25,7 @@ js/tools.js             Print button, two-step clear, plain-text paste, picked r
 fonts/                  Patrick Hand (SIL Open Font License) for typed answers on the printable tools
 css/book.css            One stylesheet for every page, including the six phase colors
 js/book.js              Chapter order, contents menu, phase road, previous/next links, last-updated date
-images/                 Sunrise artwork, brick tile for the footer, OCTC logo
+images/                 Sunrise artwork and OCTC logo
 ```
 
 Each phase page has the same three parts, carried over from the 2025 Path to Success Advising Guide: **Goal** (in the colored header, under the phase name), **How it looks**, and **Questions to try**.
