@@ -1,2 +1,57 @@
-# Path-to-Success-Coaching
-Path to Success: An Appreciative Coaching Guide. A living reference for OCTC Success Coaches and anyone working with students one-on-one, built on the six phases of Appreciative Advising. Part of OCTC's Appreciative Campus Project.
+# Path to Success: An Appreciative Coaching Guide
+
+**[Open the guide](https://octc-instructional-design.github.io/Path-to-Success-Coaching/)**
+
+A living reference for OCTC Success Coaches and anyone working with students one-on-one, built on the six phases of Appreciative Advising. Part of OCTC's Appreciative Campus Project.
+
+> The repository name in the link is **case-sensitive**. `Path-to-Success-Coaching` works; `path-to-success-coaching` does not.
+
+## Structure
+
+```
+index.html              Cover and table of contents
+about.html              About Appreciative Advising, plus Sources and credits
+getting-ready.html      Getting Ready to Connect (appointment prep)
+disarm.html             Phase 1
+discover.html           Phase 2
+dream.html              Phase 3
+design.html             Phase 4
+deliver.html            Phase 5
+dont-settle.html        Phase 6
+resources.html          Resources and Referrals
+css/book.css            One stylesheet for every page, including the six phase colors
+js/book.js              Chapter order, contents menu, phase road, previous/next links, last-updated date
+images/                 Sunrise artwork (sun.svg, sun-mark.svg)
+```
+
+Each phase page has the same three parts, carried over from the 2025 Path to Success Advising Guide: **Goal**, **How it looks**, and **Questions to try**.
+
+## Adding or changing a page
+
+1. Copy an existing page as a template. Phase pages set `data-phase="1"` through `"6"` on `<body>` to pick up their color.
+2. Add the page to the `CHAPTERS` list at the top of `js/book.js`. The contents menu, the road, and previous/next links all build from that list.
+3. Add it to the table of contents in `index.html`.
+
+## Rules
+
+1. **Never rename or move a published file.** Blackboard links and bookmarks point to these paths.
+2. **Lowercase, with hyphens instead of spaces**, for every new file.
+3. **Last updated is automatic.** Each page shows the date of its latest commit, looked up from GitHub. Also update the date typed in the page's footer; it shows if GitHub can't be reached.
+4. **Outside links open in a new tab.** `js/book.js` adds this and the screen-reader notice to every link that leaves the site.
+5. **No student information, ever.** The site is public. Example students must be clearly made up.
+6. **Resource names and links live on `resources.html`.** Phase pages link there so a renamed office means one edit.
+7. **Credit what we use.** The six phases and their names come from the Appreciative Advising model (Bloom, Hutson, & He). Explain ideas in our own words and cite the source. Workbook activities and FAU instruments (the advisor self-assessment and the Appreciative Advising Inventory) are not reproduced here without permission.
+8. **After changing `css/book.css` or `js/book.js`**, raise the `?v=` number on every page so browsers load the new version.
+
+## Design
+
+The theme is the road and the sunrise from the original guide's cover and OCTC's logo, with a rainbow of six phase colors. OCTC navy (`#011d41`), blue (`#00467f`), and gold (`#e7a614`) frame the pages. Bright phase colors are for bars and accents only; text uses the deep version of each color, which meets WCAG AA contrast. A phase is always labeled with its name and number, so color is never the only signal.
+
+## Sources
+
+- Adapted from OCTC's *Path to Success Advising Guide* (2025).
+- Bloom, J. L., Hutson, B. L., & He, Y. (2008). *The appreciative advising revolution*. Stipes Publishing.
+- Bloom, J. L., Hutson, B. L., He, Y., & Konkle, E. (2014). *The appreciative advising revolution training workbook: Translating theory to practice*. Stipes Publishing.
+- [Office of Appreciative Education, Florida Atlantic University](https://www.fau.edu/education/programs/appreciative-education/)
+
+Questions or corrections: Stephanie Self, Instructional Designer & eLearning Coordinator, stephanie.self@kctcs.edu
