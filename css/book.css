@@ -105,9 +105,12 @@ li { margin: 0 0 .45rem; }
 .cover .road a::before { opacity: .9; }
 
 .toc { list-style: none; padding: 0; margin: 1.25rem 0; display: grid; gap: 8px; }
-.toc a { display: grid; grid-template-columns: 2.6rem 1fr auto; gap: 10px; align-items: center; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 12px; text-decoration: none; color: var(--ink); border-left: 6px solid var(--c, var(--gold)); }
+.toc a { display: grid; grid-template-columns: 2.6rem 1fr auto; gap: 14px; align-items: center; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 12px; text-decoration: none; color: var(--ink); }
 .toc a:hover { background: var(--ground); }
-.toc .num { font-weight: 800; color: var(--muted); font-variant-numeric: tabular-nums; }
+.badge { width: 2.6rem; height: 2.6rem; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 1.2rem; font-variant-numeric: tabular-nums; }
+.badge-phase { background: var(--c); color: var(--navy); }
+.badge-intro { border: 2px solid var(--gold); color: var(--navy); background: var(--gold-soft); }
+.toc li:last-child .badge-intro { border-color: var(--blue); background: #e8f1fa; color: var(--blue); }
 .toc strong { display: block; color: var(--navy); font-size: 1.05rem; }
 .toc small { display: block; color: var(--muted); font-size: .9rem; line-height: 1.4; }
 .toc .arrow { color: var(--muted); }
