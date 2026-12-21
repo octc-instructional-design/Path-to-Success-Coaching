@@ -21,7 +21,7 @@ dont-settle.html        Phase 6
 resources.html          Resources and Referrals
 css/book.css            One stylesheet for every page, including the six phase colors
 js/book.js              Chapter order, contents menu, phase road, previous/next links, last-updated date
-images/                 Sunrise artwork (sun.svg, sun-mark.svg)
+images/                 Sunrise and brick road artwork, OCTC logo
 ```
 
 Each phase page has the same three parts, carried over from the 2025 Path to Success Advising Guide: **Goal**, **How it looks**, and **Questions to try**.
@@ -46,6 +46,8 @@ Each phase page has the same three parts, carried over from the 2025 Path to Suc
 ## Design
 
 The theme is the road and the sunrise from the original guide's cover and OCTC's logo, with a rainbow of six phase colors. OCTC navy (`#011d41`), blue (`#00467f`), and gold (`#e7a614`) frame the pages. Bright phase colors are for bars and accents only; text uses the deep version of each color, which meets WCAG AA contrast. A phase is always labeled with its name and number, so color is never the only signal.
+
+The OCTC logo (`images/owensboro-logo-horizontal.png`) is the approved horizontal RGB version from [stephs-stuff/steph-ai-style](https://github.com/stephs-stuff/steph-ai-style/blob/main/OCTC-Brand-Assets.md). Don't recolor or redraw it; follow the [KCTCS brand guide](https://kctcs.edu/newsroom/marketing/brand-guide/).
 
 ## Sources
 

@@ -103,6 +103,7 @@ li { margin: 0 0 .45rem; }
 .cover p.lede { max-width: 40rem; margin: 14px auto 0; color: var(--muted); }
 .cover .road { max-width: 600px; margin: 22px auto 0; }
 .cover .road a::before { opacity: .9; }
+.cover-logo { display: block; width: min(260px, 70%); height: auto; margin: 30px auto 4px; }
 
 .toc { list-style: none; padding: 0; margin: 1.25rem 0; display: grid; gap: 8px; }
 .toc a { display: grid; grid-template-columns: 2.6rem 1fr auto; gap: 10px; align-items: center; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 12px; text-decoration: none; color: var(--ink); border-left: 6px solid var(--c, var(--gold)); }
