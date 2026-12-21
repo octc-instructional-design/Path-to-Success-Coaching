@@ -21,6 +21,8 @@ dont-settle.html        Phase 6
 resources.html          Resources and Referrals
 prep-sheet.html         Printable tool: Appointment Prep Sheet (for coaches)
 my-path-plan.html       Printable tool: My Path to Success Plan (filled in with a student, given to them)
+coaches/                For Success Coaches section (access code): index.html, student-voice.html
+js/gate.js              Access-code gate for the coaches section
 js/tools.js             Print button, two-step clear, plain-text paste, picked resources
 fonts/                  Patrick Hand (SIL Open Font License) for typed answers on the printable tools
 css/book.css            One stylesheet for every page, including the six phase colors
@@ -46,6 +48,14 @@ Each phase page has the same three parts, carried over from the 2025 Path to Suc
 6. **Resource names and links live on `resources.html`.** Phase pages link there so a renamed office means one edit.
 7. **Credit what we use.** The six phases and their names come from the Appreciative Advising model (Bloom, Hutson, & He). Explain ideas in our own words and cite the source. Workbook activities and FAU instruments (the advisor self-assessment and the Appreciative Advising Inventory) are not reproduced here without permission.
 8. **After changing `css/book.css` or `js/book.js`**, raise the `?v=` number on every page so browsers load the new version.
+
+## For Success Coaches section
+
+`coaches/` holds working material for coaches, starting with **What Our Students Tell Us** (term results from the Appreciative Advising Inventory in FYE 100). It is linked from the cover and the Contents menu, and `js/gate.js` asks for an access code. Pages in this folder set `data-root="../"` on `<body>` so the shared navigation links work, and carry `noindex` so search engines skip them.
+
+**The gate is a courtesy, not security.** GitHub Pages serves every file publicly, and the page text is visible in this repository. Use it to keep material out of casual view; never put student names, individual results, or anything confidential here. To change the code, replace `CODE` in `js/gate.js` with `btoa('newcode')` (run that in any browser console). Codes are not case-sensitive.
+
+**Updating the student results each term:** replace the numbers and the term name in `coaches/student-voice.html` after the AAI term report is approved (Week 8, fall and spring). Name topics in plain words, not the inventory's item wording, and keep the FAU credit.
 
 ## Printable tools (experimental)
 

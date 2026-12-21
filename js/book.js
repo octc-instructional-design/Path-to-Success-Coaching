@@ -15,13 +15,13 @@
     { file: "deliver.html", title: "Deliver", phase: 5 },
     { file: "dont-settle.html", title: "Don't Settle", phase: 6 },
     { file: "resources.html", title: "Resources and Referrals" },
-    { file: "student-voice.html", title: "What Our Students Tell Us" },
     { file: "prep-sheet.html", title: "Appointment Prep Sheet" },
     { file: "my-path-plan.html", title: "My Path to Success Plan" }
   ];
   var REPO = "octc-instructional-design/Path-to-Success-Coaching";
 
   var here = location.pathname.split("/").pop() || "index.html";
+  var ROOT = "";
   function pad(n) { return (n < 10 ? "0" : "") + n; }
   function el(tag, attrs, text) {
     var e = document.createElement(tag);
@@ -31,6 +31,8 @@
   }
 
   document.addEventListener("DOMContentLoaded", function () {
+    ROOT = document.body.getAttribute("data-root") || "";
+    var inSection = ROOT !== "";
     /* Contents menu */
     var slot = document.querySelector("[data-contents]");
     if (slot) {
@@ -38,18 +40,23 @@
       det.appendChild(el("summary", {}, "Contents"));
       var ul = el("ul", { "class": "contents-list" });
       var homeLi = el("li");
-      var home = el("a", { href: "index.html" });
+      var home = el("a", { href: ROOT + "index.html" });
       home.appendChild(el("span", { "class": "num" }, ""));
       home.appendChild(el("span", {}, "Cover and contents"));
-      if (here === "index.html") home.setAttribute("aria-current", "page");
+      if (here === "index.html" && !inSection) home.setAttribute("aria-current", "page");
       homeLi.appendChild(home); ul.appendChild(homeLi);
       CHAPTERS.forEach(function (c, i) {
-        var li = el("li"), a = el("a", { href: c.file });
+        var li = el("li"), a = el("a", { href: ROOT + c.file });
         a.appendChild(el("span", { "class": "num" }, pad(i + 1)));
         a.appendChild(el("span", {}, c.title));
-        if (c.file === here) a.setAttribute("aria-current", "page");
+        if (c.file === here && !inSection) a.setAttribute("aria-current", "page");
         li.appendChild(a); ul.appendChild(li);
       });
+      var sLi = el("li"), sA = el("a", { href: ROOT + "coaches/index.html" });
+      sA.appendChild(el("span", { "class": "num" }, ""));
+      sA.appendChild(el("span", {}, "For Success Coaches"));
+      if (inSection) sA.setAttribute("aria-current", "page");
+      sLi.appendChild(sA); ul.appendChild(sLi);
       det.appendChild(ul);
       slot.appendChild(det);
       document.addEventListener("keydown", function (e) { if (e.key === "Escape" && det.open) { det.open = false; det.querySelector("summary").focus(); } });
@@ -74,7 +81,7 @@
     /* Previous / next */
     var pager = document.querySelector("[data-pager]");
     var idx = -1;
-    CHAPTERS.forEach(function (c, i) { if (c.file === here) idx = i; });
+    if (!inSection) CHAPTERS.forEach(function (c, i) { if (c.file === here) idx = i; });
     if (pager && idx > -1) {
       var nav2 = el("nav", { "class": "pager", "aria-label": "Previous and next pages" });
       var prev = idx === 0 ? { file: "index.html", title: "Cover and contents" } : CHAPTERS[idx - 1];
@@ -111,7 +118,7 @@
         var cached = JSON.parse(sessionStorage.getItem(key) || "null");
         if (cached && cached.date) { show(cached.date); if (Date.now() - cached.checked < 900000) return; }
       } catch (e) { /* storage blocked in some embeds */ }
-      fetch("https://api.github.com/repos/" + REPO + "/commits?sha=main&per_page=1&path=" + encodeURIComponent(here), { headers: { Accept: "application/vnd.github+json" } })
+      fetch("https://api.github.com/repos/" + REPO + "/commits?sha=main&per_page=1&path=" + encodeURIComponent((inSection ? "coaches/" : "") + here), { headers: { Accept: "application/vnd.github+json" } })
         .then(function (r) { return r.ok ? r.json() : null; })
         .then(function (c) {
           var d = c && c[0] && c[0].commit && c[0].commit.committer.date;
