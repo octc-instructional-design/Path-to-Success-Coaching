@@ -104,6 +104,11 @@ li { margin: 0 0 .45rem; }
 .cover .road { max-width: 600px; margin: 22px auto 0; }
 .cover .road a::before { opacity: .9; }
 
+.toc-group { margin: 1.75rem 0 .5rem; font-size: .8rem; font-weight: 800; letter-spacing: .09em; text-transform: uppercase; color: var(--muted); }
+.toc-phases { color: var(--navy); }
+.toc-phases::after { content: ""; display: block; height: 6px; margin-top: 8px; border-radius: 3px;
+  background: linear-gradient(90deg, var(--p1) 0 16.2%, transparent 16.2% 16.8%, var(--p2) 16.8% 32.9%, transparent 32.9% 33.5%, var(--p3) 33.5% 49.7%, transparent 49.7% 50.3%, var(--p4) 50.3% 66.5%, transparent 66.5% 67.1%, var(--p5) 67.1% 83.2%, transparent 83.2% 83.8%, var(--p6) 83.8% 100%); }
+.toc-group + .toc { margin-top: 0; }
 .toc { list-style: none; padding: 0; margin: 1.25rem 0; display: grid; gap: 8px; }
 .toc a { display: grid; grid-template-columns: 2.6rem 1fr auto; gap: 14px; align-items: center; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 12px; text-decoration: none; color: var(--ink); }
 .toc a:hover { background: var(--ground); }
