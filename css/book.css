@@ -181,7 +181,9 @@ table.data td:last-child, table.data th:last-child { text-align: right; width: 7
 .tool-actions button.secondary { background: #fff; color: var(--blue); }
 .tool-actions button:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
 .sheet { border: 1px solid var(--rule); border-radius: 14px; padding: 22px 24px; background: #fff; }
-.sheet-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-bottom: 12px; border-bottom: 3px solid var(--gold); margin-bottom: 6px; }
+.sheet-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding-bottom: 0; margin-bottom: 6px; }
+.sheet-head::after { content: ""; flex: 1 0 100%; height: 6px; margin-top: -4px; border-radius: 3px;
+  background: linear-gradient(90deg, var(--p1) 0 16.2%, #ffffff 16.2% 16.8%, var(--p2) 16.8% 32.9%, #ffffff 32.9% 33.5%, var(--p3) 33.5% 49.7%, #ffffff 49.7% 50.3%, var(--p4) 50.3% 66.5%, #ffffff 66.5% 67.1%, var(--p5) 67.1% 83.2%, #ffffff 83.2% 83.8%, var(--p6) 83.8% 100%); }
 .sheet-head h2 { margin: 0; font-size: 1.45rem; color: var(--navy); }
 .sheet-head p { margin: 2px 0 0; color: var(--muted); font-size: .9rem; }
 .sheet-head img { height: 34px; width: auto; }
@@ -224,7 +226,7 @@ table.data td:last-child, table.data th:last-child { text-align: right; width: 7
   body.tool .sheet { border: 0; padding: 0; }
   body.tool .sec { margin-top: 13px; }
   body.tool .sec h3 { margin-bottom: 6px; font-size: 12.5pt; }
-  body.tool .sheet-head { padding-bottom: 10px; }
+  body.tool .sheet-head { padding-bottom: 0; gap: 10px; }
   body.tool .sheet-head h2 { font-size: 18pt; }
   body.tool .sheet-head img { height: 32px; }
   body.tool .fld .lab { font-size: 8.5pt; margin-bottom: 2px; }
