@@ -21,7 +21,7 @@ dont-settle.html        Phase 6
 resources.html          Resources and Referrals
 css/book.css            One stylesheet for every page, including the six phase colors
 js/book.js              Chapter order, contents menu, phase road, previous/next links, last-updated date
-images/                 Sunrise and brick road artwork, OCTC logo
+images/                 Sunrise artwork, brick tile for the footer, OCTC logo
 ```
 
 Each phase page has the same three parts, carried over from the 2025 Path to Success Advising Guide: **Goal**, **How it looks**, and **Questions to try**.
